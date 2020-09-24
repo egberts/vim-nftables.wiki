@@ -2,4 +2,4 @@ Welcome to the vim-nftables wiki!
 
 Design
 ======
-[Top-level NFTABLES Keywords]
+(Top-level NFTABLES Keywords)
