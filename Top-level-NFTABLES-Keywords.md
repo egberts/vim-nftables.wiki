@@ -12,7 +12,7 @@ The dot, pydot, python-graph and python-image all failed to produce a readable i
 
 [[images/top-level-grainy.png \| height=240px]]
 
-What does work is [GIMP](https://gimp.org) using 44cm wide, 443cm height @ 10,000 pixel/cm:
+What does work is [GIMP](https://gimp.org) using 10in wide, 30in height @ 1,500 pixel/cm with X:Y ratio of 30:60.
 
 SUB-GRAPHING
 ------------
