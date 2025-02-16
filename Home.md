@@ -2,4 +2,5 @@ Welcome to the vim-nftables wiki!
 
 Design
 ======
-[Top-level NFTABLES Keywords](wiki/Top-level-NFTABLES-Keywords)
+[How I Did This](wiki/How-I-Did-This)
+[Graphing Large Syntax Tree](wiki/Graphing-Large-Syntax-Tree)
