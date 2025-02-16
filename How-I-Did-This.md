@@ -26,10 +26,5 @@ Click on "Convert" button.
 
 In the "W3C-style grammar" textbox, copy entire text content into a file (`nftables.ebnf-w3c`).
 
-Converting EBNF to Railroad Diagram
-=====
-```console
-$ reset;cat; cat BREAKDOWN-NFTABLES.md 
-```
+You get this ![railroad diagram of nftables](doc/nftables-railroad-chart.xhtml).
 
-[Actual HTML Graph of nftables syntax tree](doc/nftables.html)
