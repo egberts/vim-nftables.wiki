@@ -26,5 +26,5 @@ Click on "Convert" button.
 
 In the "W3C-style grammar" textbox, copy entire text content into a file (`nftables.ebnf-w3c`).
 
-You get this ![railroad diagram of nftables](doc/nftables-railroad-chart.xhtml).
+You get this [railroad diagram of nftables](doc/nftables-railroad-chart.xhtml).
 
