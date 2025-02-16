@@ -28,3 +28,4 @@ In the "W3C-style grammar" textbox, copy entire text content into a file (`nftab
 
 You get this (screenshot of a) ![railroad diagram of nftables](https://github.com/egberts/vim-nftables/blob/master/doc/screenshot-railroad-graph.png).
 
+A much larger PNG image file of the ![nftables syntax](https://github.com/egberts/vim-nftables/blob/master/doc/nftables.svg)
