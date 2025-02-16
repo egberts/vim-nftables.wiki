@@ -32,4 +32,4 @@ Converting EBNF to Railroad Diagram
 $ reset;cat; cat BREAKDOWN-NFTABLES.md 
 ```
 
-![Actual Graph](doc/nftables.html)
+[Actual HTML Graph of nftables syntax tree](doc/nftables.html)
